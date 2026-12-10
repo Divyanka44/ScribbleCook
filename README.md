@@ -1,3 +1,5 @@
+ScribbleCook
+
 An AI-powered recipe management app built with React, Supabase and the Anthropic Claude API. It reads handwritten recipes from photos, answers cooking questions in context, and turns selected recipes into a consolidated shopping list.
 
 
